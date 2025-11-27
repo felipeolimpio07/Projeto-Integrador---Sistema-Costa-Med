@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp"
+    android:background="#FAFAFA">
+
+    <!-- Botão voltar (canto esquerdo superior) -->
+    <ImageButton
+        android:id="@+id/backButton"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:background="@android:color/transparent"
+        android:padding="8dp"
+        android:contentDescription="Voltar"
+        android:src="@drawable/ic_arrow_back"
+        app:tint="@color/primaryColor"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <!-- Botão carrinho (canto direito superior) -->
+    <ImageButton
+        android:id="@+id/topCartButton"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:background="@android:color/transparent"
+        android:padding="8dp"
+        android:contentDescription="Carrinho"
+        android:src="@drawable/ic_shopping_cart"
+        app:tint="@color/primaryColor"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+
+
+    <!-- Botão primário: Comprar remédios -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/shopButton"
+        style="@style/Widget.MaterialComponents.Button"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Comprar remédios"
+        android:textAllCaps="false"
+        android:fontFamily="sans-serif-medium"
+        android:textSize="16sp"
+        android:insetTop="12dp"
+        android:insetBottom="12dp"
+        app:cornerRadius="16dp"
+        app:icon="@drawable/ic_shopping_bag"
+        app:iconTint="@android:color/white"
+        app:iconPadding="8dp"
+        app:iconGravity="textStart"
+        app:rippleColor="@color/secondaryRipple"
+        app:backgroundTint="@color/primaryColor"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/addMedicineButton"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintVertical_chainStyle="packed"
+        app:layout_constraintVertical_bias="0.4"
+        android:layout_marginTop="72dp" />
+
+    <!-- Botão secundário: Cadastrar remédios -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/addMedicineButton"
+        style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Cadastrar remédios"
+        android:textAllCaps="false"
+        android:fontFamily="sans-serif-medium"
+        android:textSize="16sp"
+        android:insetTop="12dp"
+        android:insetBottom="12dp"
+        app:cornerRadius="16dp"
+        app:strokeColor="@color/primaryColor"
+        app:strokeWidth="2dp"
+        app:icon="@drawable/ic_pill"
+        app:iconTint="@color/primaryColor"
+        app:iconPadding="8dp"
+        app:iconGravity="textStart"
+        app:rippleColor="@color/secondaryRipple"
+        app:backgroundTint="@android:color/transparent"
+        app:layout_constraintTop_toBottomOf="@id/shopButton"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="16dp"
+        app:layout_constraintBottom_toTopOf="@id/salesHistoryButton" />
+
+    <!-- Botão terciário: Histórico de Vendas -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/salesHistoryButton"
+        style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Histórico de Vendas"
+        android:textAllCaps="false"
+        android:fontFamily="sans-serif-medium"
+        android:textSize="16sp"
+        android:insetTop="12dp"
+        android:insetBottom="12dp"
+        app:cornerRadius="16dp"
+        app:strokeColor="@color/primaryColor"
+        app:strokeWidth="2dp"
+        app:icon="@drawable/ic_history"
+        app:iconTint="@color/primaryColor"
+        app:iconPadding="8dp"
+        app:iconGravity="textStart"
+        app:rippleColor="@color/secondaryRipple"
+        app:backgroundTint="@android:color/transparent"
+        app:layout_constraintTop_toBottomOf="@id/addMedicineButton"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="16dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintVertical_bias="0.0" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

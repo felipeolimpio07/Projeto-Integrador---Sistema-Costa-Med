@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="light_blue">#E3F2FD</color>
+    <color name="dark_blue">#1565C0</color>
+    <color name="btn_blue">#1976D2</color>
+    <color name="dark_text">#212121</color>
+    <color name="hint_text">#757575</color>
+    <color name="login_bg_start">#E3F2FD</color>
+    <color name="login_bg_end">#BBDEFB</color>
+
+    <color name="primaryColor">#1976D2</color>  <color name="secondaryRipple">#448AFF</color> </resources>

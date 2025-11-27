@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="18dp" />
+            <solid android:color="#D0D0D0" /> <padding
+            android:bottom="1.5dp"
+            android:left="1.5dp"
+            android:right="1.5dp"
+            android:top="1.5dp" />
+        </shape>
+    </item>
+
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="16.5dp" />
+            <gradient
+                android:angle="270"
+                android:endColor="#FDFDFD"
+                android:startColor="#FFFFFF"
+                android:type="linear" />
+        </shape>
+    </item>
+
+    <item
+        android:bottom="14dp"
+        android:left="14dp"
+        android:right="14dp"
+        android:top="14dp">
+        <vector
+            android:width="96dp"
+            android:height="96dp"
+            android:viewportWidth="24.0"
+            android:viewportHeight="24.0">
+            <path
+                android:fillColor="@android:color/black"
+                android:pathData="M3,3h7v7H3z M14,3h7v7h-7z M3,14h7v7H3z" />
+            <path
+                android:fillColor="@android:color/white"
+                android:pathData="M5,5h3v3H5z M16,5h3v3h-3z M5,16h3v3h-3z" />
+
+            <path
+                android:fillColor="@android:color/black"
+                android:pathData="M10,6h1v1h-1z M12,6h1v1h-1z M14,6h1v1h-1z M6,10h1v1H6z M6,12h1v1H6z M6,14h1v1H6z M10,18h1v1h-1z M12,18h1v1h-1z M14,18h1v1h-1z M18,10h1v1h-1z M18,12h1v1h-1z M18,14h1v1h-1z" />
+
+            <path
+                android:fillColor="@android:color/black"
+                android:pathData="M11,11h2v2h-2z M10,9h1v1h-1z M9,10h1v1H9z M13,10h1v1h-1z M14,9h1v1h-1z M11,13h1v1h-1z M13,11h1v1h-1z M10,15h1v1h-1z M15,14h1v1h-1z M9,16h1v1H9z M12,15h1v1h-1z M16,16h1v1h-1z M17,10h1v1h-1z M10,10h1v1h-1z M11,9h1v1h-1z M12,12h1v1h-1z M14,12h1v1h-1z M11,15h1v1h-1z M16,11h1v1h-1z M15,12h1v1h-1z M12,14h1v1h-1z M13,9h1v1h-1z M9,12h1v1H9z M13,15h1v1h-1z M14,11h1v1h-1z M10,13h1v1h-1z M15,15h1v1h-1z M11,10h1v1h-1z M17,13h1v1h-1z M9,11h1v1H9z M13,13h1v1h-1z M10,14h1v1h-1z M15,10h1v1h-1z M12,9h1v1h-1z M9,14h1v1H9z M16,13h1v1h-1z M11,12h1v1h-1z M14,15h1v1h-1z M10,11h1v1h-1z M17,11h1v1h-1z M12,10h1v1h-1z M9,13h1v1H9z M13,12h1v1h-1z M11,14h1v1h-1z M16,14h1v1h-1z M10,12h1v1h-1z M14,13h1v1h-1z M12,11h1v1h-1z M15,11h1v1h-1z M11,16h1v1h-1z M9,15h1v1H9z M13,14h1v1h-1z M16,15h1v1h-1z M12,16h1v1h-1z M14,16h1v1h-1z M15,13h1v1h-1z M17,15h1v1h-1z M9,17h1v1H9z M11,17h1v1h-1z M13,17h1v1h-1z M15,17h1v1h-1z M17,17h1v1h-1z M10,17h1v1h-1z M12,17h1v1h-1z M14,17h1v1h-1z M16,17h1v1h-1z M18,17h1v1h-1z M19,17h1v1h-1z M17,16h1v1h-1z M19,16h1v1h-1z M16,12h1v1h-1z M18,13h1v1h-1z M19,12h1v1h-1z M16,9h1v1h-1z M18,9h1v1h-1z M19,9h1v1h-1z M17,8h1v1h-1z M19,8h1v1h-1z M17,7h1v1h-1z M19,7h1v1h-1z M17,6h1v1h-1z M19,6h1v1h-1z M17,5h1v1h-1z M19,5h1v1h-1z M17,4h1v1h-1z M19,4h1v1h-1z M17,3h1v1h-1z M19,3h1v1h-1z M17,18h1v1h-1z M19,18h1v1h-1z M17,19h1v1h-1z M19,19h1v1h-1z M17,20h1v1h-1z M19,20h1v1h-1z M17,21h1v1h-1z M19,21h1v1h-1z M16,21h1v1h-1z M14,21h1v1h-1z M12,21h1v1h-1z M10,21h1v1h-1z M8,21h1v1H8z M7,21h1v1H7z M5,21h1v1H5z M4,21h1v1H4z M3,21h1v1H3z M3,20h1v1H3z M3,19h1v1H3z M3,18h1v1H3z M3,17h1v1H3z M3,16h1v1H3z M3,15h1v1H3z M3,14h1v1H3z M3,13h1v1H3z M3,12h1v1H3z M3,11h1v1H3z M3,10h1v1H3z M3,9h1v1H3z M3,8h1v1H3z M3,7h1v1H3z M3,6h1v1H3z M3,5h1v1H3z M3,4h1v1H3z M3,3h1v1H3z M4,3h1v1H4z M5,3h1v1H5z M6,3h1v1H6z M7,3h1v1H7z M8,3h1v1H8z M9,3h1v1H9z M10,3h1v1H10z M11,3h1v1H11z M12,3h1v1H12z M13,3h1v1H13z M14,3h1v1H14z M15,3h1v1H15z M16,3h1v1H16z M17,3h1v1H17z M18,3h1v1H18z M19,3h1v1H19z M20,3h1v1H20z" />
+        </vector>
+    </item>
+</layer-list>
